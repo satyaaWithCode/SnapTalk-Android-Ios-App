@@ -1,0 +1,23 @@
+
+server:
+  port: 8081
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/snapTalk
+
+# Twilio configuration
+# YOUR_TWILIO_SID
+
+twilio:
+  account:
+    sid:  YOUR_TWILIO_SID
+  auth:
+    token: 54b6933b6c207041a176ef68098a6510
+  phone:
+    number: +12294848345
+
+logging:
+  level:
+    org.springframework.security: DEBUG
